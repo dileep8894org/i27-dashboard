@@ -1,4 +1,5 @@
 name: Path filter
+run-name: " Triggered the ${{ github.ref_name }} by ${{ github.actor }} "
 on:
   workflow_dispatch:
   push:
@@ -8,7 +9,7 @@ on:
     paths:
     - 'src/**' # any file inside the src folder
     - 'pom.xml' # build.. pom.xml changed
-    - 'Dockerfile' # when a docker file is changed workflow will trigeer 
+    - 'Dockerfile' # when a docker file is changed workflow will trigger
 jobs:
   show-info:
     runs-on: ubuntu-latest
@@ -23,5 +24,5 @@ jobs:
             echo " Branch : ${{ github.ref_name }}"
             echo " This workflow is triggered by : ${{ github.actor }}"
             echo " CommitSHA is : ${{ github.sha }}"
-            
+
             
