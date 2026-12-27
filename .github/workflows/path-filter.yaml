@@ -19,7 +19,7 @@ jobs:
             echo " ============================== "
             echo " triggered by: PUSH EVENT "
             echo " ============================== "
-            echo " Event riggered by : ${{ github.event_name }}"
+            echo " Event triggered by : ${{ github.event_name }}"
             echo " Repository : ${{ github.Repository }}"
             echo " Branch : ${{ github.ref_name }}"
             echo " This workflow is triggered by : ${{ github.actor }}"
